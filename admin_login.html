@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход для админа</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        function checkPassword() {
+            const password = document.getElementById("password").value;
+            if (password === "1111") {
+                window.location.href = "admin.html";
+            } else {
+                alert("Неверный пароль. Попробуйте снова.");
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>Вход для администратора</h1>
+        <input type="password" id="password" placeholder="Введите пароль" />
+        <button onclick="checkPassword()">Войти</button>
+        <button onclick="location.href='index.html'">Назад в главное меню</button>
+    </div>
+</body>
+</html>

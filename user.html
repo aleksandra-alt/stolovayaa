@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход для пользователя</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Меню для пользователя</h1>
+        <div class="meal">
+            <h2>Комплексный обед - 150 рублей</h2>
+            <h3>Выберите время для обеда:</h3>
+            <select id="lunchTime">
+                <option value="10:15">10:15 - 10:35</option>
+                <option value="12:15">12:15 - 12:35</option>
+                <option value="14:15">14:15 - 14:35</option>
+            </select>
+            <button class="payment-btn" onclick="makePayment()">Оплатить</button>
+        </div>
+        <button onclick="location.href='index.html'">Назад в главное меню</button>
+    </div>
+
+    <script>
+        function makePayment() {
+            const selectedTime = document.getElementById("lunchTime").value;
+            window.location.href = `payment_success.html?time=${selectedTime}`;
+        }
+    </script>
+</body>
+
+</html>

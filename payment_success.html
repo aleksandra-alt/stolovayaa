@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оплата успешна</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 style="color: red;">Ваш обед на перемене <span id="lunch-time"></span> оплачен!</h1>
+        <button onclick="location.href='index.html'">Назад в главное меню</button>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const time = urlParams.get('time');
+        document.getElementById("lunch-time").innerText = time;
+    </script>
+</body>
+
+</html>
